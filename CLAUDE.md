@@ -25,9 +25,9 @@ The personal portfolio of **ilyes badreddine rahmouni**: an applied mathematicia
 
 ## Page structure (top to bottom)
 
-1. One-line intro.
+1. Header: his photo (`me.jpg`, 320×320 crop from the same cutout used in `og.png`, shown at 104px) next to the one-line intro.
 2. **what i do for businesses**: online stores, learning platforms, automation. These are 3 lines.
-3. **proof**: 30+ Shopify stores, bacplan (incubator-registered EdTech startup), 1st place with his team in the regional round of the National Youth Hackathon 2026.
+3. **proof**: 30+ Shopify stores plus a client referral (a client in e-commerce since 2009, 1000+ sales, referred him to a friend; no names on the page), bacplan (incubator-registered EdTech startup), athar (won Youth RISE 2026 + 1st in the Sétif regional round of the National Youth Hackathon 2026).
 4. **Contact buttons**: WhatsApp (primary), Telegram, e-mail, with the raw contacts in a muted line under them.
 5. About (education), things built, competitions, the upcoming vibe coding course, tools.
 6. **Skills inside `<details>`**, closed by default: the a1–c2 scale explanation, then 8 categories.
@@ -57,7 +57,12 @@ The 8 categories are ai, web development, wordpress + e-commerce, design + conte
 - The old "i offer some services" block was replaced by "what i do for businesses" at the top. Contact moved up as buttons.
 - "vibe coding" stays at b2. It was missing from his newest list, so the old level was kept.
 - His WhatsApp (+213 669 67 22 26) and Telegram (@mrilyes1) are public on purpose. He gave them to be shown.
-- Open Graph and Twitter meta tags exist so that links shared in WhatsApp, Telegram and LinkedIn show a preview card. There is no preview image yet.
+- **athar competitions, exact facts (do not mix them up):** two different competitions. (1) **Youth RISE 2026**, organized by the Ministry of Youth, digital solutions for volunteering: team athar **won the final** on 5 Dec 2026. (2) **National Youth Hackathon 2026**: team athar won **1st place in the regional round in Sétif**, then reached the **national final in Algiers but did not win it**. Never write that they won the national hackathon.
+- The book "خطة البكالوريا" was **co-written** with Gar Maârouf Boucina. Say "co-wrote", never "wrote".
+- The incubator homepage and the "1st out of 18 teams" web design competition are the same project.
+- "Use Ilyes" is public on GitHub (https://github.com/Mrilyes2020/plugin-use-ilyes) but still marked "in progress".
+- Real client work used as proof: the Telegram game top-up bot for a phone-services shop (Flexy / BaridiMob, Python), and the client referral above.
+- Open Graph and Twitter meta tags exist so that links shared in WhatsApp, Telegram and LinkedIn show a preview card. The preview image is `og.png` (1200×630, light theme, his photo cropped from a team picture, plus name, services, "30+ Shopify stores · won Youth RISE 2026" and the URL). If a fact on it changes, regenerate it.
 
 ## Deploying
 
@@ -80,5 +85,5 @@ GitHub Pages updates about a minute after the push.
    - `index.html` gets a small "recent work" section that fetches `updates.json` and lists the latest entries with dates. It must still work if the file is missing or empty.
    - The purpose: visitors see new work being added every week. That is the proof that he works a lot.
 3. **Skill proof links.** He plans a Google Drive folder with one PDF per skill showing his work (for example, the WordPress / LMS PDF shows his WordPress projects). When he sends the links, each skill name becomes a link to its PDF.
-4. **A preview image** (1200×630) for the link card, once he provides a photo or logo.
+4. ~~A preview image~~ done (`og.png`).
 5. **Optional custom domain** (for example `ilyes.dz` or `ilyes.me`) to replace the `/mrilyes/` URL.
